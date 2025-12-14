@@ -8,7 +8,7 @@ import NotFound from "./pages/NotFound";
 
 
 
-const App = () => (
+const App = () => ( 
   
     <TooltipProvider>
       <Toaster />
