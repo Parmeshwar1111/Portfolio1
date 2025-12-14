@@ -9,7 +9,7 @@ import NotFound from "./pages/NotFound";
 
 
 const App = () => ( 
-  
+   
     <TooltipProvider>
       <Toaster />
       <Sonner />
